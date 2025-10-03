@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="w-full h-full p-10 bg-zinc-900 text-white">
+    <div class="nav mb-10">
+      <a  class="text-blue-500 mx-4" href="/read">Read Users</a>
+    </div>
+    <h1 class="text-3xl  tracking-tighter mb-6 mx-4">Update User</h1>
+    <form method="POST" action="/update/<%= user._id%>" class="px-4">
+      <input class="px-5 py-2 border-2 border-zinc-800 rounded outline-none bg-transparent text-white" type="text" placeholder="Name" name="name" value="<%= user.name%>" >
+      <input class="px-5 py-2 border-2 border-zinc-800 rounded outline-none bg-transparent text-white" type="text" placeholder="email" name="email" value="<%= user.email%>">
+      <input class="px-5 py-2 border-2 border-zinc-800 rounded outline-none bg-transparent text-white" type="text" placeholder="image" name="image" value="<%= user.image%>">
+      <input class="bg-blue-500 text-white text-sm font-medium px-5 py-2 rounded-lg cursor-pointer text-black hover:bg-yellow-600" type="submit" value="Update User"/>
+    </form>
+  </div>
+</body>
+</html>
